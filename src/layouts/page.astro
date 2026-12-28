@@ -12,12 +12,13 @@ export interface Props {
   type?: 'website' | 'article'
   publishedDate?: string
   displayTitle?: string
+  noindex?: boolean
 }
 
-const { title, description, gradientStart, gradientEnd, type = 'website', publishedDate, displayTitle } = Astro.props as Props
+const { title, description, gradientStart, gradientEnd, type = 'website', publishedDate, displayTitle, noindex = false } = Astro.props as Props
 ---
 
-<Layout title={title} description={description} type={type} publishedDate={publishedDate}>
+<Layout title={title} description={description} type={type} publishedDate={publishedDate} noindex={noindex}>
   <div class="flex min-h-screen flex-col">
     <div class="flex-1">
       <div

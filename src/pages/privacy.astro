@@ -1,0 +1,79 @@
+---
+import PageLayout from '@layouts/page.astro'
+import IntroText from '@components/intro-text.astro'
+---
+
+<PageLayout
+  title="Privacy"
+  description="How simonswiss.com and Simon's private video publishing app handle data."
+  gradientStart="from-cyan-400"
+  gradientEnd="to-sky-500"
+  noindex
+>
+  <div class="mx-auto max-w-3xl pt-10">
+    <IntroText>
+      I built a small app that posts my own videos to my own accounts, including
+      YouTube. I'm its only user.
+    </IntroText>
+    <p class='\"font-party' mt-4 text-lg text-gray-500 sm:text-xl\">
+      This page is here to make Google happy :)
+    </p>
+
+    <article
+      class="prose prose-purple lg:prose-lg xl:prose-xl max-w-none pt-10 pb-8"
+    >
+      <h2>What the app does on YouTube</h2>
+      <p>It can:</p>
+      <ul>
+        <li>
+          read my channel's name and ID, to check it's posting to the right
+          place
+        </li>
+        <li>
+          upload and schedule my videos, with the titles and descriptions I
+          choose
+        </li>
+      </ul>
+      <p>
+        It isn't open to anyone else, and it doesn't collect data about viewers,
+        subscribers or other YouTube users.
+      </p>
+
+      <h2>My login stays on my own computers</h2>
+      <p>
+        My YouTube login and a list of what the app has posted are saved on
+        computers I own. The login is only sent to Google, to connect to
+        YouTube. I don't sell data from my Google account or use it for ads.
+      </p>
+      <p>
+        I can remove the app's access at any time in my{' '}
+        <a href="https://myaccount.google.com/connections"
+          >Google account settings</a
+        >.
+      </p>
+      <p>
+        The app uses YouTube API Services, which are covered by the{' '}
+        <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and
+        the{' '}
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+      </p>
+
+      <h2>This website uses Google Analytics</h2>
+      <p>
+        It shows me which pages people visit. Google explains{' '}
+        <a href="https://policies.google.com/technologies/partner-sites"
+          >how it uses this data</a
+        >, and you can <a href="https://tools.google.com/dlpage/gaoptout"
+          >opt out in your browser</a
+        >.
+      </p>
+
+      <h2>Questions</h2>
+      <p>
+        Message me on <a href="https://instagram.com/simonswiss">Instagram</a>.
+      </p>
+
+      <p><small>Last updated 29 December 2026</small></p>
+    </article>
+  </div>
+</PageLayout>

@@ -10,7 +10,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   site: 'https://simonswiss.com/',
-  integrations: [mdx(), sitemap(), robotsTxt(), react(), keystaticAstro()],
+  integrations: [mdx(), sitemap({ filter: (page) => !page.includes('/privacy') }), robotsTxt(), react(), keystaticAstro()],
   vite: {
     plugins: [tailwindcss()],
   },

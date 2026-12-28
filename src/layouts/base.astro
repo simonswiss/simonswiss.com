@@ -9,6 +9,7 @@ export interface Props {
   image?: string
   type?: 'website' | 'article'
   publishedDate?: string
+  noindex?: boolean
 }
 
 const {
@@ -17,13 +18,14 @@ const {
   image = SEO_IMAGE,
   type = 'website',
   publishedDate,
+  noindex = false,
 } = Astro.props as Props
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
-    <BaseHead title={title} description={description} image={image} type={type} publishedDate={publishedDate} />
+    <BaseHead title={title} description={description} image={image} type={type} publishedDate={publishedDate} noindex={noindex} />
   </head>
   <body class="antialiased selection:bg-purple-400 selection:text-white">
     <main>

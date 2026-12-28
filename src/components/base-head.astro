@@ -9,9 +9,10 @@ export interface Props {
   image: string
   type?: 'website' | 'article'
   publishedDate?: string
+  noindex?: boolean
 }
 
-const { title, description, image, type = 'website', publishedDate } = Astro.props
+const { title, description, image, type = 'website', publishedDate, noindex = false } = Astro.props
 const url = Astro.url
 const canonicalURL = new URL(Astro.url.pathname, Astro.site)
 
@@ -36,6 +37,7 @@ const formattedTitle = url.pathname === '/' ? title : title + ' | simonswiss'
 <title>{formattedTitle}</title>
 <meta name="title" content={formattedTitle} />
 <meta name="description" content={description} />
+{noindex && <meta name="robots" content="noindex" />}
 
 {/* Google Analytics */}
 {url.hostname === 'simonswiss.com' && <GoogleAnalytics id="G-WV49SXX0P7" />}
